@@ -1,11 +1,11 @@
 # Table of contents
 
 * What is DuckRails
-* Installation
-  * [Native]()
-  * [Docker]()
+* Setting up the application
+  * [natively](https://github.com/iridakos/duckrails/wiki/Setup-DuckRails-natively)
+  * via docker
 * Creating mocks
-  * [Simple mock]()
-  * [Dynamic mock]()
-  * [Wrapping an existing API]()
-  * [Advanced mock]()
+  * Simple mock
+  * Dynamic mock
+  * Mock wrapping an existing API call
+  * Advanced mock
