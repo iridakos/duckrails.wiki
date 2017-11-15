@@ -4,10 +4,10 @@ Welcome to the **DuckRails** wiki!
 
 * What is DuckRails
 * Setting up the application
-  * [natively](https://github.com/iridakos/duckrails/wiki/Setting-up-the-DuckRails-natively)
-  * [via docker]()
+  * [natively](https://github.com/iridakos/duckrails/wiki/Setup-DuckRails-natively)
+  * via docker
 * Creating mocks
-  * [Simple mock]()
-  * [Dynamic mock]()
-  * [Mock wrapping an existing API call]()
-  * [Advanced mock]()
+  * Simple mock
+  * Dynamic mock
+  * Mock wrapping an existing API call
+  * Advanced mock
