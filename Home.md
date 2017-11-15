@@ -4,7 +4,7 @@ Welcome to the **DuckRails** wiki!
 
 * What is DuckRails
 * Setting up the application
-  * [natively]()
+  * [natively](https://github.com/iridakos/duckrails/wiki/Setting-up-the-DuckRails-natively)
   * [via docker]()
 * Creating mocks
   * [Simple mock]()
