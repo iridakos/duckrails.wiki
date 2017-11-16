@@ -164,4 +164,6 @@ return JSON.stringify(obj);
 }
 ```
 
+***
+
 **Next:** [Creating mocks](https://github.com/iridakos/duckrails/wiki/Creating-mocks)
