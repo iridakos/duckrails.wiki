@@ -13,4 +13,5 @@ Mocks whose body and headers can dynamically change. This can be achieved by usi
 * [Create a simple static mock]()
 * [Create a dynamic mock with embedded ruby]()
 * [Create a dynamic mock with javascript]()
+* [Create a mock that wraps and existing API endpoint]
 * [Create an advanced mock]()
