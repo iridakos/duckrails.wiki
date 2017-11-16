@@ -1,7 +1,7 @@
 # Table of contents
 
 * [What is DuckRails](https://github.com/iridakos/duckrails/wiki/What-is-DuckRails)
-* Setting up the application
+* [Setting up the application](https://github.com/iridakos/duckrails/wiki/Setting-up-the-application)
   * [natively](https://github.com/iridakos/duckrails/wiki/Setup-DuckRails-natively)
   * via docker
 * Creating mocks
