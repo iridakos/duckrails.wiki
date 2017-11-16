@@ -8,7 +8,7 @@
   * [The mock form](https://github.com/iridakos/duckrails/wiki/Using-the-mock-form)
   * [The mock index page]()
 * [Creating mocks](https://github.com/iridakos/duckrails/wiki/Creating-mocks)
-  * [Simple mock]()
+  * [Simple mock](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock)
   * [Dynamic mock with embedded ruby]()
   * [Dynamic mock with javascript]()
   * [Mock wrapping an existing API call]()
