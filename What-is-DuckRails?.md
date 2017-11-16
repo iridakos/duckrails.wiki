@@ -6,7 +6,7 @@ The purpose of the tool is to allow developers to easily mock API endpoints **ou
 If you deal with API endpoints and you need to mock some of them for any reason, yes. 
 
 # I don’t know ruby
-Knowing ruby is not required. It would just help you define ruby dynamic mocks easier (embedded ruby). No worries, you can still define dynamic responses by selecting Javascript as the mock’s body type.
+Knowing ruby **is not required**. It would just help you define ruby dynamic mocks easier (embedded ruby). No worries, you can still define dynamic responses by selecting Javascript as the mock’s body type.
 
 # What are dynamic mocks?
 Instead of defining a mock to always respond with some static content, you can also configure it to dynamically resolve the content to serve. For example, you can access the original request’s parameters and headers and decide how you could respond. View example of mocks [here](TODO-link).
