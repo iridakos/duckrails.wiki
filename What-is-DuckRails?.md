@@ -9,7 +9,7 @@ If you deal with API endpoints and you need to mock some of them for any reason,
 Knowing ruby **is not required**. It would just help you define ruby dynamic mocks easier (embedded ruby). No worries, you can still define dynamic responses by selecting Javascript as the mock’s body type.
 
 # What are dynamic mocks?
-Instead of defining a mock to always respond with some static content, you can also configure it to dynamically resolve the content to serve. For example, you can access the original request’s parameters and headers and decide how you could respond. You can see how to create dynamic mocks with **Embedded Ruby** [here]() and with **Javascript** [here]().
+Instead of defining a mock to always respond with some static content, you can also configure it to dynamically resolve the content to serve. For example, you can access the original request’s parameters and headers and decide how you could respond. You can see how to create dynamic mocks with **Embedded Ruby** [here (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-embedded-ruby) and with **Javascript** [here (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-javascript).
 
 # Why would I need to mock API endpoints that I want to consume?
 Some reasons:
