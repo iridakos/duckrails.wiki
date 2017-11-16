@@ -163,3 +163,5 @@ return JSON.stringify(obj);
   "body": "Hello world!!!"
 }
 ```
+
+**Next:** [Creating mocks](https://github.com/iridakos/duckrails/wiki/Creating-mocks)
