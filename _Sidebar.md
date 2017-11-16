@@ -12,4 +12,4 @@
   * [Dynamic mock with embedded ruby](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-embedded-ruby)
   * [Dynamic mock with javascript](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-javascript)
   * [Mock wrapping an existing API call](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-that-wraps-an-existing-API-call)
-  * [Advanced mock]()
+  * [Advanced mock](https://github.com/iridakos/duckrails/wiki/Creating-an-advanced-mock)
