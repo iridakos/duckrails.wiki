@@ -1,0 +1,4 @@
+The application doesn't have many pages and their usage is pretty straight forward.
+
+* [Using the mock form]()
+* [Viewing mocks via the mock index page]()
