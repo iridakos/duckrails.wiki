@@ -5,7 +5,7 @@
   * [natively](https://github.com/iridakos/duckrails/wiki/Setup-DuckRails-natively)
   * [via docker](https://github.com/iridakos/duckrails/wiki/Setup-DuckRails-via-Docker)
 * [Using DuckRails](https://github.com/iridakos/duckrails/wiki/Using-DuckRails)
-  * [The mock form]()
+  * [The mock form](https://github.com/iridakos/duckrails/wiki/Using-the-mock-form)
   * [The mock index page]()
 * [Creating mocks](https://github.com/iridakos/duckrails/wiki/Creating-mocks)
   * [Simple mock]()
