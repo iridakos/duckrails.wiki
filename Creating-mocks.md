@@ -10,8 +10,8 @@ Mocks whose body and headers can dynamically change. This can be achieved by usi
 
 # How to
 
-* [Create a simple static mock]()
-* [Create a dynamic mock with embedded ruby]()
-* [Create a dynamic mock with javascript]()
-* [Create a mock that wraps and existing API endpoint]()
-* [Create an advanced mock]()
+* [Create a simple static mock (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock)
+* [Create a dynamic mock with embedded ruby (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-embedded-ruby)
+* [Create a dynamic mock with javascript (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-javascript)
+* [Create a mock that wraps and existing API endpoint (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-that-wraps-an-existing-API-call)
+* [Create an advanced mock (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-an-advanced-mock)
