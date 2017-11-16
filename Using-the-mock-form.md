@@ -1,0 +1,1 @@
+One of the key pages of DuckRails is the mock form. Here you will find the documentation of the purpose and the functionality of each field of the form.
