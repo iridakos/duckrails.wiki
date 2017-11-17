@@ -9,7 +9,7 @@
   * [The mock index page](https://github.com/iridakos/duckrails/wiki/Using-the-mock-index-page)
 * [Creating mocks](https://github.com/iridakos/duckrails/wiki/Creating-mocks)
   * [Route paths with variables](https://github.com/iridakos/duckrails/wiki/Route-paths-with-variables)
-  * [Simple mock (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock)
+  * [Static mock](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock)
   * [Dynamic mock with embedded ruby (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-embedded-ruby)
   * [Dynamic mock with javascript (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-javascript)
   * [Mock wrapping an existing API call (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-that-wraps-an-existing-API-call)
