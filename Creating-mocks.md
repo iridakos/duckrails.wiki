@@ -10,6 +10,7 @@ Mocks whose body and headers can dynamically change. This can be achieved by usi
 
 # How to
 
+* [Define route paths with variables](https://github.com/iridakos/duckrails/wiki/Route-paths-with-variables)
 * [Create a simple static mock (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock)
 * [Create a dynamic mock with embedded ruby (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-embedded-ruby)
 * [Create a dynamic mock with javascript (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-javascript)
