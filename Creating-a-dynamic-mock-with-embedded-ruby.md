@@ -1,6 +1,6 @@
 Now we will create a new mock but this time it will not be [static](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock). Its content will be being resolved each time upon request. Suppose that the real endpoint that we will mock responds with JSON containing information about the reading status of a user for a specific book.
 
-The script type that we are going to use is `Embedded Ruby` and you will soon see how easily will accomplish the dynamic behavior of the mock.
+The script type that we are going to use is `Embedded Ruby` and you will soon see how easily we will accomplish the dynamic behavior of the mock.
 
 Create a new mock as shown here:
 [[https://github.com/iridakos/duckrails/blob/master/documentation/wiki/resources/images/duckrails-dynamic-mock-general-tab.png|alt=DuckRails dynamic mock general tab]]
