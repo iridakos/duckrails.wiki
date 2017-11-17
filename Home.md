@@ -1,7 +1,5 @@
 Welcome to the **DuckRails** wiki!
 
-# Table of contents
-
 * [What is DuckRails?](https://github.com/iridakos/duckrails/wiki/What-is-DuckRails%3F)
 * [Setting up the application](https://github.com/iridakos/duckrails/wiki/Setting-up-the-application)
   * [natively](https://github.com/iridakos/duckrails/wiki/Setup-DuckRails-natively)
