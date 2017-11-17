@@ -12,5 +12,5 @@
   * [Static mock](https://github.com/iridakos/duckrails/wiki/Creating-a-simple-static-mock)
   * [Dynamic mock with embedded ruby](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-embedded-ruby)
   * [Dynamic mock with javascript](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-with-Javascript)
-  * [Mock wrapping an existing API call (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-that-wraps-an-existing-API-call)
-  * [Advanced mock (TODO)](https://github.com/iridakos/duckrails/wiki/Creating-an-advanced-mock)
+  * [Mock wrapping an existing API call](https://github.com/iridakos/duckrails/wiki/Creating-a-dynamic-mock-that-wraps-an-existing-API-call)
+  * [Advanced mock (WIP)](https://github.com/iridakos/duckrails/wiki/Creating-an-advanced-mock)
