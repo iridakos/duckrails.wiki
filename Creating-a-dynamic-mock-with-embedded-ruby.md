@@ -7,7 +7,7 @@ Create a new mock as shown here:
 
 **Important note:** mind the path. As you can see, it contains two variables, the `:username` and the `:book_title`. Since we are going to use a script to resolve the body content, we have access to the request's parameters thus if we want to use these variables, all we have to do is to fetch their value via the `@parameters` variable. Don't worry, you will understand once you see the code snippet below.
 
-Now fill in the `Response body` tab fields as show here:
+Now fill in the `Response body` tab fields as shown here:
 [[https://github.com/iridakos/duckrails/blob/master/documentation/wiki/resources/images/duckrails-dynamic-mock-response-body-tab.png|alt=DuckRails dynamic mock response body tab]]
 
 As you can see, we set `Body type` to *Embedded Ruby* and filled in the `Body content` with
