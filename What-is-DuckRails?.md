@@ -2,6 +2,8 @@ DuckRails is an open source development tool built using the Ruby on Rails frame
 
 The purpose of the tool is to allow developers to easily mock API endpoints **outside** their applications.
 
+![DuckRails home page](https://github.com/iridakos/duckrails/blob/master/documentation/wiki/resources/images/duckrails-home-page.png?raw=true)
+
 # Do I need the tool?
 If you deal with API endpoints and you need to mock some of them for any reason, yes. 
 
